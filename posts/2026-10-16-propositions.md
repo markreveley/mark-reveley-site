@@ -2,7 +2,7 @@
 type: Post
 title: "I tried to define a proposition and rediscovered programming"
 date_published: "2026-10-16"
-excerpt: "An investigation into assumptions of shared understanding between operator and agent."
+excerpt: "The following exercise is an investigation into assumptions of shared understanding between operator and agent."
 tags: [definitions, specification]
 ---
 

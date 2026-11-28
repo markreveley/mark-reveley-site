@@ -2,7 +2,7 @@
 type: Post
 title: "The False Consensus Effect"
 date_published: "2026-11-27"
-excerpt: "Operators hold all the leverage over their agents, and power removes the reason to model the other side. The projection trap."
+excerpt: "The projection trap occurs when we outsource the need to understand to those who must obey us."
 tags: [governance, comprehension]
 ---
 TLDR: People's relationships to agents in 2026 reflect a power differential akin to master/slave relationships. This leads to detrimental projections by the human operator that we might call the projection trap. The effect of this is often unregulated bureaucracy and markdown sprawl.

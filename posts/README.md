@@ -8,7 +8,7 @@ Required frontmatter fields:
 - `type: Post`
 - `title`: the displayed post title
 - `date_published`: an ISO date (`YYYY-MM-DD`)
-- `excerpt`: optional text shown on the Posts landing-page card
+- `excerpt`: optional text shown on the Posts landing-page card: a sentence, or a run of consecutive sentences, quoted word for word from the post, never a summary (markdown emphasis dropped)
 - `tags`: optional list of lowercase, hyphenated category slugs, such as
   `[agent-failures, governance]`. Each must be mapped exactly once in
   [`taxonomy.yml`](taxonomy.yml), which nests them under broader categories;

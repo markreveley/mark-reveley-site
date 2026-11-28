@@ -2,7 +2,7 @@
 type: Post
 title: "The Devil Is in the Spec"
 date_published: "2026-11-20"
-excerpt: "Docs used to trail the code. Now the natural language spec drives it, and the details that matter have moved."
+excerpt: "The devil was in the details of the code, it's now in the details of the spec."
 tags: [specification, comprehension]
 ---
 One of the effects of having an agent at your disposal is you have to begin thinking in terms of how to delegate. This seems obvious, but how you do that is not always clear.

@@ -17,7 +17,7 @@ Read with [`next-operator.md`](next-operator.md). Rewrite both at the end of eac
 
 ## Environment facts
 
-- **Publishing a post:** the build reads only top-level `posts/*.md`, so `posts/drafts/` and `posts/roughs/` are never published. When formatting the operator's draft, fix plain typos, keep their phrasing, fragments and odd commas, and list the fixes in the reply. Give it `tags` from `posts/taxonomy.yml`, adding a category there if none fits.
+- **Publishing a post:** the build reads only top-level `posts/*.md`, so `posts/drafts/` and `posts/roughs/` are never published. When formatting the operator's draft, fix plain typos, keep their phrasing, fragments and odd commas, and list the fixes in the reply. Give it `tags` from `posts/taxonomy.yml`, adding a category there if none fits. Its `excerpt` is a sentence or consecutive sentences quoted word for word from the post, never a summary.
 - **Build and test:** `python3 site/build.py` and `python3 -m unittest discover -s tests` (needs PyYAML and markdown-it-py; `uv run --no-project --with-requirements site/requirements.txt -- python site/build.py` works without installing them).
 - **Google Tasks** through `gws`: the token expired; see `next-operator.md`.
 
