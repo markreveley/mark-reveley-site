@@ -1,6 +1,6 @@
 ---
 type: Post
-title: "The False Consensus Effect"
+title: "The Projection Trap"
 date_published: "2026-11-27"
 excerpt: "People's relationships to AI in 2026 reflect an extreme power differential. This leads to detrimental projections by the human operator that we might call the projection trap."
 tags: [governance, comprehension]
