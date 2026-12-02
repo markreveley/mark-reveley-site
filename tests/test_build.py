@@ -234,7 +234,9 @@ class SiteBuildTests(unittest.TestCase):
             self.assertEqual(about.count('rel="me noreferrer"'), len(profiles))
             self.assertIn('class="about-heading"', about)
             self.assertIn('class="about-social-links"', about)
-            self.assertEqual(about.count('class="social-icon"'), len(profiles))
+            self.assertEqual(about.count('class="social-icon"'), len(profiles) + 1)
+            self.assertIn('href="https://open.spotify.com/artist/0hc2qwaU2xy7LUd0FRjcHK"', about)
+            self.assertIn('aria-label="Dirtwire on Spotify"', about)
             self.assertNotIn("Elsewhere", about)
     def test_builds_posts_from_markdown_records(self):
         with isolated_site() as (posts, output):
