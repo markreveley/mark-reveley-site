@@ -224,9 +224,7 @@ class SiteBuildTests(unittest.TestCase):
 
             about = (output / "about.html").read_text(encoding="utf-8")
             profiles = {
-                "Substack": "https://substack.com/@markreveley1",
                 "GitHub": "https://github.com/markreveley",
-                "X": "https://x.com/markreveley",
                 "LinkedIn": "https://www.linkedin.com/in/mark-r-9aab133/",
             }
             for service, profile in profiles.items():
