@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smuggled Assumptions — Mark Reveley</title>
+<meta name="description" content="Smuggled assumptions are pernicious and deceptive. When more documents are being generated than can be audited by hand, smuggled assumptions can survive and propagate themselves like a virus.">
+<link rel="stylesheet" href="../style.css">
+<script defer src="../random-posts.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="brand" href="../index.html">Mark Reveley</a>
+  <nav class="mainnav" aria-label="Sections"><a href="../index.html" aria-current="page">Posts</a><a href="../about.html">About</a></nav>
+</header>
+<main id="main">
+<article class="post-body" data-post-slug="2026-12-04-smuggled-assumptions">
+  <header class="hero">
+    <div class="section-heading">
+      <h1>Smuggled Assumptions</h1>
+      <div class="section-controls">
+      <button class="random-toggle" type="button" data-random-post data-root="../" aria-label="Load a random post" title="Load a random post"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2.5"/><g class="die-face" data-die-face="1"><circle cx="12" cy="12" r="1"/></g><g class="die-face" data-die-face="2"><circle cx="8" cy="8" r="1"/><circle cx="16" cy="16" r="1"/></g><g class="die-face" data-die-face="3"><circle cx="8" cy="8" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="16" cy="16" r="1"/></g><g class="die-face" data-die-face="4"><circle cx="8" cy="8" r="1"/><circle cx="16" cy="8" r="1"/><circle cx="8" cy="16" r="1"/><circle cx="16" cy="16" r="1"/></g><g class="die-face is-visible" data-die-face="5"><circle cx="8" cy="8" r="1"/><circle cx="16" cy="8" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="8" cy="16" r="1"/><circle cx="16" cy="16" r="1"/></g><g class="die-face" data-die-face="6"><circle cx="8" cy="7.5" r="1"/><circle cx="16" cy="7.5" r="1"/><circle cx="8" cy="12" r="1"/><circle cx="16" cy="12" r="1"/><circle cx="8" cy="16.5" r="1"/><circle cx="16" cy="16.5" r="1"/></g></svg></button>
+      <a class="filter-toggle" href="../index-expanded.html" aria-label="Show post tags" title="Show post tags"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.75"/></svg></a>
+    </div>
+    </div>
+    <p class="attrib"><time datetime="2026-12-04">4 December 2026</time></p>
+  </header>
+  <p>Recently while working on a harness project I was discussing with the agent the nature of bottlenecks in the software development lifecycle. I commented how we humans are the bottleneck, and time-wise, our responses are the choke point. This was an aside related to something tangential to our focus at that time - something to consider, not something to set as settled or to anchor onto.</p>
+<p>The agent however concluded then that operator response time was the measurement worth optimizing for. This was never acknowledged as a priority or an orientation, but the agent took it as an actionable truth. This became explicit when the agent wrote a plan for a feature, and stated: &quot;Expect the human's part to dominate and to be the thing worth fixing.&quot; It was definitely not the thing worth fixing - at least not in my mind. Our priorities were not aligned, but it had slipped under my radar. There was a smuggled assumption that would wreak some minor degree of havoc in the days to come.</p>
+<p>I moved forward, focusing on legibility and usability, but the agent would continue to be anchored on optimizing for user response time, without ever stating it in discussion. It continued to silently propagate through plans and documents.</p>
+<p>Eventually I encountered the line &quot;Waiting time is the number that shows whether answering requests is a burden at all, which several other plans assume&quot; in a plan and investigated. I discussed with the agent the fact that this was not what we should consider to be an actionable metric, and it was removed. So I thought.</p>
+<p>Unbeknownst to me, in a plan covering telemetry, the waiting time was still defined as &quot;the useful number&quot; - but a hedge was added beside it: &quot;not a claim that the time is wasted.&quot; What I had thought was a process of removing the assumption had led to a strange unrelated hedge being added instead. &quot;Waiting time&quot; also stayed in two of the project's next steps and in a section of the tutorial.</p>
+<p>Days later, an agent read the plans and then reported waiting time as a useful measure to me in a thread. I didn't put together yet that this was a smuggled assumption, or where it had come from. I raised the possibility that going to sleep would delegitimize the measurement. The agent conceded. All references to waiting time have since been removed. So I am told.</p>
+<p>Smuggled assumptions are pernicious and deceptive. When more documents are being generated than can be audited by hand, smuggled assumptions can survive and propagate themselves like a virus.</p>
+<p>Specs, testing, provability, and observability are what allows us to trust the software we build. The same needs to be said for natural language statements of intention. Natural language needs to be secured as rigorously as code, which is not easy to do. Traceability and attribution become lost in a sea of associations and exchanges. People once said every line of code was a liability. Now, every line spoken is.</p>
+
+  <ul class="tags"><li><a href="../tags/agentic-engineering.html">Agentic engineering</a></li><li><a href="../tags/agent-failures.html">Agent failures</a></li><li><a href="../tags/governance.html">Governance</a></li></ul>
+</article>
+</main>
+</body>
+</html>
