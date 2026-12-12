@@ -2,7 +2,7 @@
 type: Post
 title: "The Guitar Can't Play Itself"
 date_published: "2026-12-11"
-excerpt: "The difference is the guitar can't play itself."
+excerpt: "Here's what I know about AI that isn't in some way mediated by AI - nothing."
 tags: [learning, value-and-meaning]
 ---
 Here's what I know about AI that isn't in some way mediated by AI - nothing.
