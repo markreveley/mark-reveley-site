@@ -1,6 +1,6 @@
 ---
 type: Post
-title: "Copying in Real Time"
+title: "Cassettes and Meaning"
 date_published: "2026-12-18"
 excerpt: "What's been lost is meaning born of scarcity and necessity. A lot has been gained in its place, most of it tied to immediacy and accessibility."
 tags: [value-and-meaning]
