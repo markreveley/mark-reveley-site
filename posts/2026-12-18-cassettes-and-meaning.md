@@ -2,7 +2,7 @@
 type: Post
 title: "Cassettes and Meaning"
 date_published: "2026-12-18"
-excerpt: "What's been lost is meaning born of scarcity and necessity. A lot has been gained in its place, most of it tied to immediacy and accessibility."
+excerpt: "In the age of cassettes, it was normal to copy from a tape to a blank tape by playing them both at the same time and listening through to the entire recording that was being copied in real time."
 tags: [value-and-meaning]
 ---
 In the age of cassettes, it was normal to copy from a tape to a blank tape by playing them both at the same time and listening through to the entire recording that was being copied in real time. Fidelity loss was accepted. The time it took to listen to and monitor the recording was accepted. It was embraced. It was an opportunity to listen to whatever that recording was. And every moment that you spent listening to it was one born of excitement. Excitement tied to the fact that something that was unobtainable was now obtained, captured on your own physical artifact that you had control of, allowing you to listen to that recording whenever you wanted. It felt like a cheat code.
